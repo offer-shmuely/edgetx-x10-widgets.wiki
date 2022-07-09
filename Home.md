@@ -1,6 +1,6 @@
 edgetx additional widgets
 
-[BattAnalog](/wiki/BattAnalog)
+[BattAnalog](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/BattAnalog)
 
-[GaugeRotary](/wiki/GaugeRotary)
+[GaugeRotary](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/BattAnalog)
 
