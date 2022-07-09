@@ -1,3 +1,3 @@
 edgetx additional widgets
 
-aa
+[BattAnalog](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/BattAnalog)
