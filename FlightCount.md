@@ -3,7 +3,7 @@ Horus Widget that count number of flights
 
 * flight considered successful: ofter 20sec the engine above 25%, and telemetry is active (to indicated that the model connected), and safe switch ON
 * flight considered ended: ofter 20sec of battery disconnection (detected by no telemetry)
-* warning: do NOT use this widget if model is using GV9!!!
+* _**warning: do NOT use this widget if model is using GV9!!!**_
 
 
 widget assume as follow:
