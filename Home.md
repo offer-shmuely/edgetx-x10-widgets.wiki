@@ -10,3 +10,9 @@ edgetx additional widgets
 
 ![sample1](https://user-images.githubusercontent.com/7026911/178123212-a795f6c5-9cdc-4092-a768-da63c007ba7d.png)
 
+
+[FlightCount](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/FlightCount)
+![FlightCount1](https://user-images.githubusercontent.com/7026911/178123316-f0b45705-08b3-40c8-b6a8-c480e35f4397.jpg)
+
+
+
