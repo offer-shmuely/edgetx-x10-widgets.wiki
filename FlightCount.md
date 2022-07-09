@@ -1,5 +1,4 @@
-FlightCount
-Horus Widget that count number of flights
+Horus Widget that _**count number of flights**_
 
 * flight considered successful: ofter 20sec the engine above 25%, and telemetry is active (to indicated that the model connected), and safe switch ON
 * flight considered ended: ofter 20sec of battery disconnection (detected by no telemetry)
@@ -21,3 +20,14 @@ states:
 
 
 ![FlightCount1](https://user-images.githubusercontent.com/7026911/178123337-8a018baf-59f0-49c9-889a-d75c43bf715f.jpg)
+
+
+
+### To change the existing number of flight, edit the value of GV9
+
+![FlightCount2](https://user-images.githubusercontent.com/7026911/178123546-9eb77df9-86f2-4d76-a94c-258ce9ba71ed.jpg)
+
+![FlightCount3](https://user-images.githubusercontent.com/7026911/178123549-776c9053-67c0-4c25-aae1-1226e1fa6f4e.jpg)
+
+
+
