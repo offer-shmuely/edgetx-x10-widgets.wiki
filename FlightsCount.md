@@ -17,7 +17,8 @@ state machine:
 * no telemetry for 8s => flight-completed
 
 ## view of the widget on the Top Bar
-![image](https://user-images.githubusercontent.com/7026911/179351776-e6aa9d1b-0448-4248-b5f9-e81c817103e8.png)
+![image](https://user-images.githubusercontent.com/7026911/180636637-19002398-5e59-41ad-970c-d05a52200ae7.png)
+
 
 ## view of the widget with debug mode on
 ![image](https://user-images.githubusercontent.com/7026911/179842342-3712a618-de92-405c-a73d-bcf12d6ca961.png)
