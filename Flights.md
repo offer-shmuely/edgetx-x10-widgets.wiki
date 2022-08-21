@@ -16,6 +16,11 @@ state machine:
 * all-flags on for 30s => flight-on
 * no telemetry for 8s => flight-completed
 
+Note: 
+* there is two options of voice indication (just copy flight_logged2.wav-->flight_logged.wav, flight_ended2.wav-->flight_ended.wav)
+* you can also put your own
+* if you do not like the sound, just delete the files
+
 ## view of the widget on the Top Bar
 ![image](https://user-images.githubusercontent.com/7026911/180636637-19002398-5e59-41ad-970c-d05a52200ae7.png)
 
