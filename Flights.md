@@ -17,7 +17,7 @@ state machine:
 * no telemetry for 8s => flight-completed
 
 Tips: 
-* there is two options of voice indication (just copy flight_logged2.wav-->flight_logged.wav, flight_ended2.wav-->flight_ended.wav)
+* there are two options of voice indication (just copy flight_logged2.wav-->flight_logged.wav, flight_ended2.wav-->flight_ended.wav)
 * you can also put your own
 * if you do not like the sound, just delete the files
 * for Heli, you need to put the arm switch in the motor switch
