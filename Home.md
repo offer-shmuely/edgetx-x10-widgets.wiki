@@ -12,9 +12,7 @@
 
 # [Flights](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/Flights)
 
-[![FlightCount1](https://user-images.githubusercontent.com/7026911/178123316-f0b45705-08b3-40c8-b6a8-c480e35f4397.jpg)](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/Flights)
-
-
+[![image](https://user-images.githubusercontent.com/7026911/192639924-367be04a-729a-4e3f-97e2-97c2fafac110.png)](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/Flights)
 
 
 <!--
