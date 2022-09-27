@@ -16,13 +16,18 @@ state machine:
 * all-flags on for 30s => flight-on
 * no telemetry for 8s => flight-completed
 
-Note: 
+Tips: 
 * there is two options of voice indication (just copy flight_logged2.wav-->flight_logged.wav, flight_ended2.wav-->flight_ended.wav)
 * you can also put your own
 * if you do not like the sound, just delete the files
+* for Heli, you need to put the arm switch in the motor switch
+* if you need a reversed arm switch (e.g. !SF) you need to do that (for now) in a logical switch
+* if you prefer different logics, do them on logical switches, and put that logical switch in both Arm & motor channel
 
 ## view of the widget on the Top Bar
-![image](https://user-images.githubusercontent.com/7026911/180636637-19002398-5e59-41ad-970c-d05a52200ae7.png)
+
+![image](https://user-images.githubusercontent.com/7026911/192639924-367be04a-729a-4e3f-97e2-97c2fafac110.png)
+
 
 
 ## view of the widget with debug mode on
