@@ -17,9 +17,10 @@
 
 
 
+<!--
 # [Histogram (not ready yet - on research stage)](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/Histogram)
 [![hist1](https://user-images.githubusercontent.com/7026911/178133917-97cd36a1-a64a-4716-8d42-bf07944fd4cc.jpg)](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/Histogram)
-
+-->
 
 # [Model Locator (by RSSI) (not a widget)](https://github.com/offer-shmuely/edgetx-x10-widgets/wiki/Model-Locator-(by-RSSI))
 
