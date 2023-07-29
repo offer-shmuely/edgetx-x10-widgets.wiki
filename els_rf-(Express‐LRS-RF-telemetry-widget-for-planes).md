@@ -1,4 +1,4 @@
-# Express-LRS RF telemetry for planes
+# Express-LRS RF telemetry widget for planes
 
 This widget display express-lrs RF telemetry
 <br>
