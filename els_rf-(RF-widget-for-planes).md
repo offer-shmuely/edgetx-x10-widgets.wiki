@@ -20,7 +20,7 @@ it also show (graphic way) the min/max of each RF field
 * rssi1 (with min-max)
 * rssi2 (with min-max)
 
-
+![image](https://github.com/offer-shmuely/edgetx-lua-scripts/assets/7026911/626b71b8-a90c-44fe-becd-b1d1f761d009)
 
 ![image](https://github.com/ExpressLRS/ExpressLRS/assets/7026911/397a5b94-b35d-48b8-8844-f26d04ef85e2)
 
