@@ -23,6 +23,7 @@ Tips:
 * for Heli, you need to put the arm switch in the motor switch
 * if you need a reversed arm switch (e.g. !SF) you need to do that (for now) in a logical switch
 * if you prefer different logics, do them on logical switches, and put that logical switch in both Arm & motor channel
+* if you do not use telemetry, set the: use_telemetry=1
 
 ## view of the widget on the Top Bar
 
