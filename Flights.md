@@ -26,23 +26,20 @@ Tips:
 * if you prefer different logics, do them on logical switches, and put that logical switch in both Arm & motor channel
 * if you do not use telemetry, set the: use_telemetry=0
 
-## view of the widget on the Top Bar
+## The widget was designed to be put in the Top Bar
 
 ![image](https://user-images.githubusercontent.com/7026911/192639924-367be04a-729a-4e3f-97e2-97c2fafac110.png)
 
 
-
-## view of the widget with debug mode on
-![image](https://user-images.githubusercontent.com/7026911/179842342-3712a618-de92-405c-a73d-bcf12d6ca961.png)
-
-![image](https://user-images.githubusercontent.com/7026911/179351598-5df629a4-846a-4c51-ad48-7f6e7ed44a01.png)
+## Debug-Mode (when placed on 1/1 or 1/2 sized widget)
+![image](https://github.com/offer-shmuely/edgetx-x10-widgets/assets/7026911/5a9828e5-0520-4fb5-b67e-0654b7bfd14e)
 
 
 ### To change the existing number of flight, edit the value of GV9
+![image](https://github.com/offer-shmuely/edgetx-x10-widgets/assets/7026911/9dd62b9c-b241-45ce-a547-6fdc93503d03)
 
-![FlightCount2](https://user-images.githubusercontent.com/7026911/178123546-9eb77df9-86f2-4d76-a94c-258ce9ba71ed.jpg)
+![image](https://github.com/offer-shmuely/edgetx-x10-widgets/assets/7026911/5575fd2e-6a41-4e82-84f3-cf400484aa17)
 
-![FlightCount3](https://user-images.githubusercontent.com/7026911/178123549-776c9053-67c0-4c25-aae1-1226e1fa6f4e.jpg)
 
 
 
