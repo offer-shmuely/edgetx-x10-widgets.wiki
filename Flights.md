@@ -17,13 +17,14 @@ state machine:
 * no telemetry for 8s => flight-completed
 
 Tips: 
+* if widget size 1/2 or 1/1 (instead in the top bar where it design to) it will enter a debug mode 
 * there are two options of voice indication (just copy flight_logged2.wav-->flight_logged.wav, flight_ended2.wav-->flight_ended.wav)
 * you can also put your own
 * if you do not like the sound, just delete the files
-* for Heli, you need to put the arm switch in the motor switch
-* if you need a reversed arm switch (e.g. !SF) you need to do that (for now) in a logical switch
+* for Heli, for Heli, the motor-switch=arm-switch (same value for both)
+* if you need a reversed arm switch (e.g. !SF) you need to do change it (for now) in the script: inverted_arm_switch_logic=0
 * if you prefer different logics, do them on logical switches, and put that logical switch in both Arm & motor channel
-* if you do not use telemetry, set the: use_telemetry=1
+* if you do not use telemetry, set the: use_telemetry=0
 
 ## view of the widget on the Top Bar
 
