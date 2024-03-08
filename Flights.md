@@ -25,6 +25,7 @@ Tips:
 * if you need a reversed arm switch (e.g. !SF) you need to do change it (for now) in the script: inverted_arm_switch_logic=0
 * if you prefer different logics, do them on logical switches, and put that logical switch in both Arm & motor channel
 * if you do not use telemetry, set the: use_telemetry=0
+* special sound every 10 round flights
 
 ## The widget was designed to be put in the Top Bar
 
