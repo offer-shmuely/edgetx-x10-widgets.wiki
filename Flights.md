@@ -1,31 +1,125 @@
-Fight counting widget that _**count number of flights**_
+# Flights Counter Widget
 
-* flight considered successful: after 30sec the engine above 25%, and telemetry is active (to indicated that the model connected), and safe switch ON
-* flight considered ended: after 8sec of battery disconnection (detected by no telemetry)
-* _**warning: do NOT use this widget if model is using GV9!!!**_
+A smart flight counter widget for EdgeTX that automatically tracks and counts your flights.
 
-widget assume the following:
-* the model have motor
-* the motor is activated on channel 3 (can be change in settings)
-* there is telemetry with one of the above [RSSI|RxBt|A1|A2|1RSS|2RSS|RQly]
-* there is a safe switch (arm switch)
-*  global variable GV9 is free (i.e. not used)
+## What It Does
 
-state machine:
-* ground --> flight-starting --> flight-on --> flight-ending --> ground
-* all-flags on for 30s => flight-on
-* no telemetry for 8s => flight-completed
+This widget automatically counts your successful flights and stores the count in Global Variable **GV9**. It knows when you've started flying and when you've landed, playing sounds to confirm each flight is logged.
 
-Tips: 
-* if widget size 1/2 or 1/1 (instead in the top bar where it design to) it will enter a debug mode 
-* there are two options of voice indication (just copy flight_logged2.wav-->flight_logged.wav, flight_ended2.wav-->flight_ended.wav)
-* you can also put your own
-* if you do not like the sound, just delete the files
-* for Heli, for Heli, the motor-switch=arm-switch (same value for both)
-* if you need a reversed arm switch (e.g. !SF) you need to do change it (for now) in the script: inverted_arm_switch_logic=0
-* if you prefer different logics, do them on logical switches, and put that logical switch in both Arm & motor channel
-* if you do not use telemetry, set the: use_telemetry=0
-* special sound every 10 round flights
+**⚠️ IMPORTANT**: Do NOT use this widget if your model already uses GV9 for something else!
+
+---
+
+## How to Choose the Right Flight Type
+
+When you configure the widget, you'll select a flight detection type that matches your model. Here's how to choose:
+
+### **1. Plane with Telemetry**
+✈️ **Best for**: Standard airplanes with telemetry receiver
+
+**What it monitors**:
+- Telemetry signal (confirms model is connected)
+- Arm switch position
+- Motor/throttle activity
+
+**How it works**: Flight starts when all three conditions are active for 30 seconds. Flight ends when telemetry is lost (battery disconnected).
+
+---
+
+### **2. Plane no Telemetry**
+✈️ **Best for**: Airplanes without telemetry (basic receivers)
+
+**What it monitors**:
+- Arm switch position
+- Motor/throttle activity
+
+**How it works**: Flight starts when arm switch is ON and motor is active for 30 seconds. Flight ends when arm switch turns OFF.
+
+---
+
+### **3. Heli [RPM]**
+🚁 **Best for**: Helicopters with RPM sensor
+
+**What it monitors**:
+- Telemetry signal
+- Headspeed (RPM) from "Hspd" sensor
+
+**How it works**: Flight starts when headspeed exceeds 500 RPM. Flight ends when RPM drops below 500. Perfect for autorotation landings!
+
+**Requires**: "Hspd" telemetry sensor configured
+
+---
+
+### **4. Heli [Arm]**
+🚁 **Best for**: Helicopters without RPM sensor
+
+**What it monitors**:
+- Telemetry signal
+- Arm switch position
+
+**How it works**: Flight starts when telemetry is active and arm switch is ON for 30 seconds. Flight ends when telemetry is lost.
+
+---
+
+### **5. By Switch**
+🎛️ **Best for**: Any model where you want manual control
+
+**What it monitors**:
+- Only the arm switch position
+
+**How it works**: You control everything! Flight starts when you flip the switch ON, ends when you flip it OFF. The switch can be physical or a logical switch.
+
+**Use case**: Great for unusual models, or when you want to manually log flights (e.g., testing, indoor flight)
+
+---
+
+### **6. DLG [Height]**
+🪁 **Best for**: Discus Launch Gliders (hand-launched gliders)
+
+**What it monitors**:
+- Telemetry signal
+- Vertical speed (detects throw)
+- Altitude
+
+**How it works**: Flight starts when it detects your launch throw (vertical speed > 8 m/s). Flight continues while altitude is above 2 meters. Flight ends when you land (altitude < 2m).
+
+**Requires**: "Alt" (altitude) and "VSpd" (vertical speed) telemetry sensors
+
+**Special**: Only needs 1 second of flight time (vs 30 seconds for others)
+
+---
+
+## Configuration Settings
+
+- **Type**: Choose your flight detection type from above
+- **Arm Switch Position**: Which switch position means "armed" (default: SF↑)
+- **Motor Channel**: Which channel controls your motor (default: CH3)
+- **Min flight duration**: Seconds before counting as successful flight (default: 30)
+- **Enable sounds**: Hear confirmation beeps and announcements
+- **Text color**: Display color preference
+- **Auto debug**: Shows detailed status when widget is enlarged
+
+---
+
+## Tips & Tricks
+
+### Widget Placement
+- **Designed for**: Top bar of your screen
+- **Debug Mode**: Place widget in 1/2 or 1/1 size to see detailed flight status
+
+### Sounds
+- Widget plays confirmation sounds when flights are logged
+- Special celebration sound every 10 flights!
+- Don't like the sounds? Delete the .wav files in the widget folder
+- Want custom sounds? Replace the .wav files with your own
+
+### Viewing Flight Count
+The flight count is stored in **Global Variable GV9** (Flight Mode 0). You can:
+- View it on any screen that shows GV9
+- Manually edit it if needed (e.g., starting fresh or correcting count)
+
+### Flight History
+All flights are logged to `/flights-history.csv` with date, time, and duration
 
 ## The widget was designed to be put in the Top Bar
 
