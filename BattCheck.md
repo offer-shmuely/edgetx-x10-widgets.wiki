@@ -27,6 +27,14 @@ It shows the charge percent and the voltage of every cell, so a weak cell is eas
 | Show Voltage as | `Single Cell (average)` shows the lowest cell, `Total Voltage` shows the whole pack |
 | Battery Type | LiPo, LiPo-HV (high voltage), Li-Ion, LifePO4 |
 
+![BattCheck settings page](https://raw.githubusercontent.com/wiki/offer-shmuely/edgetx-x10-widgets/images/battcheck/settings.png)
+
+Battery Type
+![BattCheck battery type options](https://raw.githubusercontent.com/wiki/offer-shmuely/edgetx-x10-widgets/images/battcheck/settings-battery-type.png)
+
+Show Voltage as
+![BattCheck show voltage options](https://raw.githubusercontent.com/wiki/offer-shmuely/edgetx-x10-widgets/images/battcheck/settings-show-voltage.png)
+
 ## Layouts
 The layout is selected automatically according to the widget size.
 * **Top bar**: percent, voltage and a small battery icon
