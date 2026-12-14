@@ -127,7 +127,7 @@ All flights are logged to `/flights-history.csv` with date, time, and duration
 
 
 ## Debug-Mode (when placed on 1/1 or 1/2 sized widget)
-![image](https://github.com/offer-shmuely/edgetx-x10-widgets/assets/7026911/5a9828e5-0520-4fb5-b67e-0654b7bfd14e)
+<img width="803" height="488" alt="image" src="https://github.com/user-attachments/assets/db12198d-813b-4d3b-801f-aeec3db4ca02" />
 
 
 ### To change the existing number of flight, edit the value of GV9
